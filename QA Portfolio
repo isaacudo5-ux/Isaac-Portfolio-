@@ -1,0 +1,80 @@
+ Isaac Michael Udo  
+ QA Engineer | Manual Testing • Mobile Testing • API Testing
+
+
+Profile
+
+I am a QA Engineer with practical experience testing web and mobile applications, including Android and iOS platforms, as well as backend services using Postman.
+
+My work focuses on ensuring product reliability through well-structured test cases, thorough exploratory testing, and clear defect reporting. I pay close attention to edge cases and user behaviour, with the goal of identifying issues early and improving overall product quality.
+
+
+Core Skills
+
+- Manual Testing (Web & Mobile)
+- Mobile Testing – Android & iOS
+- API Testing (Postman)
+- Test Case Design & Execution
+- Defect Logging & Tracking (JIRA)
+- Regression & Functional Testing
+- Cross-Browser Testing
+
+
+
+Project Experience
+
+Canary Finance – Web Application Testing
+Scope: User onboarding, authentication, dashboard, and transactions  
+
+Worked on validating critical user journeys within the web application. Testing covered functional flows as well as behaviour across multiple browsers.
+
+Responsibilities:
+- Designed and executed test cases for core features  
+- Performed cross-browser testing (Chrome, Firefox, Edge)  
+- Logged and tracked defects with clear reproduction steps  
+
+ Project Link: _[https://ibank.canarypointfcl.com/login]_
+
+
+
+Assets MFB – Mobile Application Testing
+Platforms: Android & iOS  
+
+Focused on testing real user interactions within the mobile app, particularly around financial operations.
+
+Responsibilities:
+- Tested login, transfers, bill payments, and dashboard flows  
+- Identified UI inconsistencies across devices  
+- Verified usability and performance during regular use  
+
+ App Link: _[https://play.google.com/store/apps/details?id=com.assetsmfb.monie_tree&pcampaignid=web_share]_
+
+
+
+Assets Internet Banking – Web Testing
+Scope: Banking workflows and transaction processes  
+
+Tested key financial operations where accuracy and reliability are critical.
+
+Responsibilities:
+- Validated login and authentication processes  
+- Tested fund transfers and transaction history  
+- Performed regression checks on existing features  
+
+ Project Link: _[https://ibank.assetsmfb.com/]_
+
+
+
+
+ Some of the Defect Highlights
+
+- **Authentication Failure (Web):** Valid users unable to log in due to backend validation issue  
+- **Unresponsive Login Action (Android):** Login button did not trigger any action after input  
+- **Transaction Visibility Issue (Internet Banking):** Completed transfers not reflecting in transaction history  
+
+These issues were prioritised based on user impact and reported with detailed reproduction steps.
+
+
+This portfolio reflects my approach to QA   practical, detail-oriented, and focused on real user experience.
+
+I’m always open to learning, improving, and taking on new challenges.
